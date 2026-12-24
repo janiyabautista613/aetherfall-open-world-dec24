@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aetherfall — Realm of the Nine Bells (open world: 9 regions, 12 towns, 120 landmarks, 80 quests, 40 items, 16 vehicles)</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #10182a; }
+  #game { position: fixed; inset: 0; display: block; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Aetherfall, an open world game: cross 9 regions and 12 towns on foot or by 16 vehicles, discover 120 landmarks, finish 80 quests and ring the Nine Bells. WASD moves, E interacts, M opens the atlas, Tab the codex."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
